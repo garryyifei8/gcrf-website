@@ -1,0 +1,28 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.about.intro.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/about/profile" />
+  <PageHero title={t.about.intro.title} subtitle={t.about.intro.subtitle} />
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto mb-12 reveal">
+        <div class="rounded-xl overflow-hidden shadow-lg mb-8"><img src="/images/about/company-intro.jpg" alt="Company" class="w-full h-72 object-cover img-lazy" loading="lazy" /></div>
+        <p class="text-xl text-[var(--text-secondary)] leading-relaxed text-center">{t.about.intro.description}</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
+        {t.about.intro.stats.map((stat, index) => (
+          <div class="reveal p-8 rounded-2xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] text-center transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+            <div class="text-4xl md:text-5xl font-black gradient-text mb-3 stat-counter">{stat.value}</div>
+            <div class="text-[var(--text-muted)] font-medium">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Footer t={t} />
+</Layout>

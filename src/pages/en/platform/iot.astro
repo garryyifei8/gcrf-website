@@ -1,0 +1,15 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import FeatureSection from '../../../components/FeatureSection.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.platform.iotPlatform.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/platform/iot" />
+  <PageHero title={t.platform.iotPlatform.title} subtitle={t.platform.iotPlatform.subtitle} description={t.platform.iotPlatform.description} />
+  <section class="bg-white pt-12 pb-0"><div class="container-custom"><div class="reveal rounded-xl overflow-hidden shadow-lg max-w-4xl mx-auto"><img src="/images/platform/iot-detail.jpg" alt="IoT Platform" class="w-full h-64 object-cover img-lazy" loading="lazy" /></div></div></section>
+  <FeatureSection title={t.platform.iotPlatform.title} subtitle={t.platform.iotPlatform.subtitle} description={t.platform.iotPlatform.description} features={t.platform.iotPlatform.features} columns={4} />
+  <Footer t={t} />
+</Layout>

@@ -1,0 +1,26 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import PageHero from '../../components/PageHero.astro';
+import Footer from '../../components/Footer.astro';
+import t from '../../i18n/zh.json';
+---
+
+<Layout title={`${t.about.partners.title} - ${t.nav.logo}`} lang="zh">
+  <Navbar t={t} currentPath="/about/partners" />
+
+  <PageHero
+    title={t.about.partners.title}
+    subtitle={t.about.partners.subtitle}
+  />
+
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="reveal rounded-2xl overflow-hidden shadow-lg">
+        <img src="/images/partners/partner-logos.jpg" alt="合作伙伴" class="w-full object-contain img-lazy" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <Footer t={t} />
+</Layout>

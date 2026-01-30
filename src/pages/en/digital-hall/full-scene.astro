@@ -1,0 +1,54 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+
+<Layout title={`${t.digitalHall.fullScene.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/digital-hall/full-scene" />
+  <PageHero title={t.digitalHall.fullScene.title} subtitle={t.digitalHall.fullScene.subtitle} description={t.digitalHall.fullScene.description} />
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="hidden md:flex items-center justify-between gap-4">
+        {t.digitalHall.fullScene.serviceChain.map((service, index) => (
+          <>
+            <div class="reveal flex-1 bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] rounded-xl p-6 text-center transition-all duration-300">
+              <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center rounded-full bg-gradient-primary text-white font-bold text-lg">{index + 1}</div>
+              <h3 class="text-lg font-bold text-[var(--text-primary)] mb-2">{service.name}</h3>
+              <p class="text-sm text-[var(--text-secondary)]">{service.description}</p>
+            </div>
+            {index < t.digitalHall.fullScene.serviceChain.length - 1 && (
+              <svg class="w-8 h-8 text-[#5956E9] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+            )}
+          </>
+        ))}
+      </div>
+      <div class="md:hidden space-y-4">
+        {t.digitalHall.fullScene.serviceChain.map((service, index) => (
+          <div class="reveal bg-white border-2 border-[#EEEEF2] rounded-xl p-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-primary text-white font-bold flex-shrink-0">{index + 1}</div>
+              <div><h3 class="text-lg font-bold text-[var(--text-primary)] mb-1">{service.name}</h3><p class="text-sm text-[var(--text-secondary)]">{service.description}</p></div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section-py bg-[var(--bg-secondary)]">
+    <div class="container-custom">
+      <h3 class="text-2xl font-bold text-[var(--text-primary)] mb-8 text-center reveal">Application Scenarios</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {t.digitalHall.fullScene.scenes.map((scene, index) => (
+          <div class="reveal bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] rounded-xl p-6 transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+            <h4 class="text-xl font-bold text-[var(--text-primary)] mb-2">{scene.name}</h4>
+            <p class="text-[var(--text-secondary)]">{scene.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Footer t={t} />
+</Layout>

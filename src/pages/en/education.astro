@@ -1,0 +1,110 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import PageHero from '../../components/PageHero.astro';
+import CaseGrid from '../../components/CaseGrid.astro';
+import Footer from '../../components/Footer.astro';
+import t from '../../i18n/en.json';
+---
+
+<Layout title={`${t.education.hero.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/education" />
+  <PageHero title={t.education.hero.title} subtitle={t.education.hero.subtitle} description={t.education.hero.description} />
+
+  <!-- AR/VR Books -->
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="mb-4 reveal"><span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">{t.education.arvrBooks.subtitle}</span></div>
+        <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4 reveal">{t.education.arvrBooks.title}</h2>
+        <p class="text-lg text-[var(--text-secondary)] reveal">{t.education.arvrBooks.description}</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <div class="reveal rounded-xl overflow-hidden shadow-lg">
+          <img src="/images/education/arvr-books.jpg" alt="AR/VR Picture Books" class="w-full h-64 object-cover img-lazy" loading="lazy" />
+        </div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:100ms">
+          <img src="/images/education/k12-platform.jpg" alt="K12 Teaching Platform" class="w-full h-64 object-cover img-lazy" loading="lazy" />
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {t.education.arvrBooks.features.map((feat, index) => (
+          <div class="reveal p-6 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300 text-center" style={`animation-delay:${index*100}ms`}>
+            <p class="text-[var(--text-primary)] font-semibold">{feat}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- K12 Platform -->
+  <section class="section-py bg-[var(--bg-secondary)]">
+    <div class="container-custom">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="mb-4 reveal"><span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">{t.education.k12Platform.subtitle}</span></div>
+        <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4 reveal">{t.education.k12Platform.title}</h2>
+        <p class="text-lg text-[var(--text-secondary)] reveal">{t.education.k12Platform.description}</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {t.education.k12Platform.features.map((feat, index) => (
+          <div class="reveal p-6 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300 text-center" style={`animation-delay:${index*100}ms`}>
+            <p class="text-[var(--text-primary)] font-semibold">{feat}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- VR Classroom -->
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="mb-4 reveal"><span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">{t.education.vrClassroom.subtitle}</span></div>
+        <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4 reveal">{t.education.vrClassroom.title}</h2>
+        <p class="text-lg text-[var(--text-secondary)] reveal">{t.education.vrClassroom.description}</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="reveal rounded-xl overflow-hidden shadow-lg">
+          <img src="/images/education/vr-classroom-1.jpg" alt="VR Classroom" class="w-full h-48 object-cover img-lazy" loading="lazy" />
+        </div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:100ms">
+          <img src="/images/education/vr-classroom-2.jpg" alt="VR Classroom" class="w-full h-48 object-cover img-lazy" loading="lazy" />
+        </div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:200ms">
+          <img src="/images/education/vr-classroom-3.jpg" alt="VR Classroom" class="w-full h-48 object-cover img-lazy" loading="lazy" />
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {t.education.vrClassroom.features.map((feat, index) => (
+          <div class="reveal p-6 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300 text-center" style={`animation-delay:${index*100}ms`}>
+            <p class="text-[var(--text-primary)] font-semibold">{feat}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section-py relative bg-gradient-to-br from-purple-50/50 via-white to-pink-50/50">
+    <div class="container-custom">
+      <div class="text-center mb-16 reveal">
+        <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4">{t.education.stats.title}</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-8 lg:gap-12">
+        {t.education.stats.items.map((stat, index) => (
+          <div class="reveal relative group" style={`animation-delay:${index*100}ms`}>
+            <div class="relative p-8 rounded-2xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300">
+              <div class="text-center space-y-3">
+                <div class="text-4xl md:text-5xl font-black gradient-text stat-counter">{stat.value}</div>
+                <div class="text-sm text-[var(--text-muted)] font-semibold uppercase tracking-wider">{stat.label}</div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CaseGrid title={t.education.cases.title} subtitle={t.education.cases.subtitle} items={t.education.cases.items} bgAlt={true} />
+  <Footer t={t} />
+</Layout>

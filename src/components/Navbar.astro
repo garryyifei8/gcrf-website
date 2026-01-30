@@ -1,0 +1,224 @@
+---
+interface Props {
+  t: any;
+  currentPath: string;
+}
+const { t, currentPath } = Astro.props;
+---
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <div class="container-custom">
+    <div class="flex items-center justify-between h-20 lg:h-24">
+      <!-- Logo -->
+      <a href={t.nav.items[0]?.href || '/'} class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center shadow-colored">
+          <span class="text-white font-black text-xl">G</span>
+        </div>
+        <span class="text-xl font-bold text-[var(--text-primary)]">{t.nav.logo}</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden lg:flex items-center gap-1">
+        {t.nav.items.map((item: any) => {
+          const isActive = currentPath === item.href || (item.children && currentPath.startsWith(item.href) && item.href !== '/');
+          const hasChildren = item.children && item.children.length > 0;
+          return (
+            <div class="relative group">
+              <a
+                href={item.href}
+                class:list={[
+                  'relative px-4 py-2 text-sm font-semibold transition-all duration-300 flex items-center gap-1',
+                  isActive ? 'text-[var(--color-primary)]' : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                ]}
+              >
+                {item.label}
+                {hasChildren && (
+                  <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                )}
+                {isActive && (
+                  <span class="absolute bottom-0 left-2 right-2 h-0.5 bg-gradient-primary rounded-full"></span>
+                )}
+              </a>
+              {hasChildren && (
+                <div class="dropdown-panel absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                  <div class="bg-white rounded-xl shadow-xl border border-[var(--border-light)] py-2 min-w-[200px]">
+                    {item.children.map((child: any) => {
+                      const isChildActive = currentPath === child.href;
+                      return (
+                        <a
+                          href={child.href}
+                          class:list={[
+                            'block px-5 py-2.5 text-sm font-medium transition-all duration-200',
+                            isChildActive
+                              ? 'text-[var(--color-primary)] bg-[#5956E9]/5'
+                              : 'text-[var(--text-secondary)] hover:text-[var(--color-primary)] hover:bg-[#5956E9]/5'
+                          ]}
+                        >
+                          {child.label}
+                        </a>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      <!-- Right Section -->
+      <div class="flex items-center gap-3">
+        <!-- Language Switch -->
+        <a
+          href={t.nav.langHref}
+          class="flex items-center gap-1.5 px-3 py-2 text-sm font-semibold text-[var(--text-secondary)] hover:text-[var(--color-primary)] transition-colors duration-300"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-width="2"/><path stroke-width="2" d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          {t.nav.lang}
+        </a>
+
+        <!-- Contact Button (desktop) -->
+        <a
+          href="/about#contact"
+          class="hidden lg:inline-flex items-center gap-2 px-6 py-2.5 rounded-lg bg-[#5956E9] text-white text-sm font-bold hover:bg-[#4845d1] transition-all duration-300"
+        >
+          {t.nav.items[t.nav.items.length - 1]?.label === '关于我们' || t.nav.items[t.nav.items.length - 1]?.label === 'About Us' ? (t.nav.lang === 'EN' ? '联系我们' : 'Contact Us') : '联系我们'}
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-button"
+          class="lg:hidden p-2 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors duration-300"
+          aria-label="Toggle menu"
+        >
+          <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div
+    id="mobile-menu"
+    class="lg:hidden fixed inset-0 top-20 bg-white/95 backdrop-blur-xl border-t border-[var(--border-light)] transform translate-x-full transition-transform duration-300 overflow-y-auto"
+  >
+    <div class="container-custom py-8">
+      <div class="flex flex-col gap-2">
+        {t.nav.items.map((item: any) => {
+          const isActive = currentPath === item.href || (item.children && currentPath.startsWith(item.href) && item.href !== '/');
+          const hasChildren = item.children && item.children.length > 0;
+          return (
+            <div>
+              <div class="flex items-center">
+                <a
+                  href={item.href}
+                  class:list={[
+                    'flex-1 px-4 py-3 text-base font-semibold rounded-lg transition-all duration-300',
+                    isActive
+                      ? 'text-[var(--color-primary)] bg-[#5956E9]/10'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-secondary)]'
+                  ]}
+                >
+                  {item.label}
+                </a>
+                {hasChildren && (
+                  <button
+                    class="mobile-submenu-toggle p-3 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                    aria-label="Toggle submenu"
+                  >
+                    <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                  </button>
+                )}
+              </div>
+              {hasChildren && (
+                <div class="mobile-submenu hidden pl-4 pb-2">
+                  {item.children.map((child: any) => {
+                    const isChildActive = currentPath === child.href;
+                    return (
+                      <a
+                        href={child.href}
+                        class:list={[
+                          'block px-4 py-2.5 text-sm font-medium rounded-lg transition-all duration-300',
+                          isChildActive
+                            ? 'text-[var(--color-primary)] bg-[#5956E9]/10'
+                            : 'text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-secondary)]'
+                        ]}
+                      >
+                        {child.label}
+                      </a>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  function handleScroll() {
+    const navbar = document.getElementById('navbar');
+    if (!navbar) return;
+    if (window.scrollY > 20) {
+      navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'border-b', 'border-[var(--border-light)]');
+    } else {
+      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'border-b', 'border-[var(--border-light)]');
+    }
+  }
+  function setupMobileMenu() {
+    const button = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    if (!button || !menu || !menuIcon || !closeIcon) return;
+    let isOpen = false;
+    button.addEventListener('click', () => {
+      isOpen = !isOpen;
+      if (isOpen) {
+        menu.classList.remove('translate-x-full');
+        menuIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      } else {
+        menu.classList.add('translate-x-full');
+        menuIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    });
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.add('translate-x-full');
+        menuIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+        document.body.style.overflow = '';
+        isOpen = false;
+      });
+    });
+    // Mobile submenu toggles
+    menu.querySelectorAll('.mobile-submenu-toggle').forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        const submenu = toggle.closest('div')?.parentElement?.querySelector('.mobile-submenu');
+        const icon = toggle.querySelector('svg');
+        if (submenu) {
+          submenu.classList.toggle('hidden');
+          icon?.classList.toggle('rotate-180');
+        }
+      });
+    });
+  }
+  document.addEventListener('DOMContentLoaded', () => { handleScroll(); setupMobileMenu(); });
+  window.addEventListener('scroll', handleScroll);
+</script>

@@ -1,0 +1,75 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import PageHero from '../../components/PageHero.astro';
+import FeatureSection from '../../components/FeatureSection.astro';
+import CaseGrid from '../../components/CaseGrid.astro';
+import Footer from '../../components/Footer.astro';
+import t from '../../i18n/en.json';
+---
+
+<Layout title={`${t.platform.hero.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/platform" />
+  <PageHero title={t.platform.hero.title} subtitle={t.platform.hero.subtitle} description={t.platform.hero.description} />
+
+  <!-- IoT Platform Header Image -->
+  <section class="bg-white pt-12 pb-0">
+    <div class="container-custom">
+      <div class="reveal rounded-xl overflow-hidden shadow-lg max-w-4xl mx-auto">
+        <img src="/images/platform/iot-detail.jpg" alt="IoT Platform" class="w-full h-64 object-cover img-lazy" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <FeatureSection id="iot" title={t.platform.iotPlatform.title} subtitle={t.platform.iotPlatform.subtitle} description={t.platform.iotPlatform.description} features={t.platform.iotPlatform.features} columns={4} />
+  <section class="bg-[var(--bg-secondary)] pt-12 pb-0">
+    <div class="container-custom">
+      <div class="reveal rounded-xl overflow-hidden shadow-lg max-w-4xl mx-auto">
+        <img src="/images/platform/media-dashboard.jpg" alt="Media Dashboard" class="w-full h-64 object-cover img-lazy" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <FeatureSection id="media" title={t.platform.mediaPlatform.title} subtitle={t.platform.mediaPlatform.subtitle} description={t.platform.mediaPlatform.description} features={t.platform.mediaPlatform.features} columns={4} bgAlt={true} />
+
+  <!-- Museum Platform -->
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="mb-4 reveal"><span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">{t.platform.museumPlatform.subtitle}</span></div>
+        <h2 class="text-3xl md:text-4xl font-bold text-[var(--text-primary)] mb-4 reveal">{t.platform.museumPlatform.title}</h2>
+        <p class="text-lg text-[var(--text-secondary)] reveal">{t.platform.museumPlatform.description}</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="reveal rounded-xl overflow-hidden shadow-lg">
+          <img src="/images/platform/museum-cms.jpg" alt="Museum Digital Platform" class="w-full h-56 object-cover img-lazy" loading="lazy" />
+        </div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:100ms">
+          <img src="/images/platform/museum-curation.jpg" alt="Curation Platform" class="w-full h-56 object-cover img-lazy" loading="lazy" />
+        </div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:200ms">
+          <img src="/images/platform/museum-detail.jpg" alt="Digital Museum" class="w-full h-56 object-cover img-lazy" loading="lazy" />
+        </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        {t.platform.museumPlatform.capabilities.map((cap, index) => (
+          <div class="reveal p-6 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+            <h4 class="text-lg font-bold text-[var(--text-primary)] mb-2">{cap.name}</h4>
+            <p class="text-sm text-[var(--text-secondary)]">{cap.description}</p>
+          </div>
+        ))}
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {t.platform.museumPlatform.specs.map((spec, index) => (
+          <div class="reveal text-center p-6 rounded-xl bg-white border border-[var(--border-light)] hover:shadow-lg transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+            <div class="text-xl font-black gradient-text mb-2">{spec.label}</div>
+            <div class="text-sm text-[var(--text-secondary)]">{spec.value}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CaseGrid title={t.platform.cases.title} subtitle={t.platform.cases.subtitle} items={t.platform.cases.items} bgAlt={true} />
+  <Footer t={t} />
+</Layout>

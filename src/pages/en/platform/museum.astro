@@ -1,0 +1,37 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.platform.museumPlatform.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/platform/museum" />
+  <PageHero title={t.platform.museumPlatform.title} subtitle={t.platform.museumPlatform.subtitle} description={t.platform.museumPlatform.description} />
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="reveal rounded-xl overflow-hidden shadow-lg"><img src="/images/platform/museum-cms.jpg" alt="Museum CMS" class="w-full h-56 object-cover img-lazy" loading="lazy" /></div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:100ms"><img src="/images/platform/museum-curation.jpg" alt="Curation" class="w-full h-56 object-cover img-lazy" loading="lazy" /></div>
+        <div class="reveal rounded-xl overflow-hidden shadow-lg" style="animation-delay:200ms"><img src="/images/platform/museum-detail.jpg" alt="Museum" class="w-full h-56 object-cover img-lazy" loading="lazy" /></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        {t.platform.museumPlatform.capabilities.map((cap, index) => (
+          <div class="reveal p-6 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+            <h4 class="text-lg font-bold text-[var(--text-primary)] mb-2">{cap.name}</h4>
+            <p class="text-sm text-[var(--text-secondary)]">{cap.description}</p>
+          </div>
+        ))}
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {t.platform.museumPlatform.specs.map((spec, index) => (
+          <div class="reveal text-center p-6 rounded-xl bg-white border border-[var(--border-light)] hover:shadow-lg transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+            <div class="text-xl font-black gradient-text mb-2">{spec.label}</div>
+            <div class="text-sm text-[var(--text-secondary)]">{spec.value}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Footer t={t} />
+</Layout>

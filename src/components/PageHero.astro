@@ -1,0 +1,39 @@
+---
+interface Props {
+  title: string;
+  subtitle?: string;
+  description?: string;
+}
+const { title, subtitle, description } = Astro.props;
+---
+
+<section class="relative min-h-[50vh] flex items-center overflow-hidden bg-gradient-to-br from-white via-purple-50/30 to-pink-50/30 pt-24">
+  <!-- Blobs -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="shape-blob shape-blob-purple" style="width:400px;height:400px;top:20%;right:5%;animation:float 12s ease-in-out infinite;"></div>
+    <div class="shape-blob shape-blob-pink" style="width:300px;height:300px;bottom:10%;left:10%;animation:float 15s ease-in-out infinite 3s;"></div>
+  </div>
+
+  <div class="container-custom relative z-10 py-16 text-center">
+    {subtitle && (
+      <div class="mb-6 reveal">
+        <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">
+          {subtitle}
+        </span>
+      </div>
+    )}
+    <h1 class="gradient-text mb-6 reveal">{title}</h1>
+    {description && (
+      <p class="text-xl text-[var(--text-secondary)] leading-relaxed max-w-3xl mx-auto reveal">
+        {description}
+      </p>
+    )}
+  </div>
+</section>
+
+<style>
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+</style>

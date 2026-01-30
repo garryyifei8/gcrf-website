@@ -1,0 +1,14 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import FeatureSection from '../../../components/FeatureSection.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.digitalHall.assetMgmt.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/digital-hall/asset-management" />
+  <PageHero title={t.digitalHall.assetMgmt.title} subtitle={t.digitalHall.assetMgmt.subtitle} description={t.digitalHall.assetMgmt.description} />
+  <FeatureSection title={t.digitalHall.assetMgmt.title} subtitle={t.digitalHall.assetMgmt.subtitle} description={t.digitalHall.assetMgmt.description} features={t.digitalHall.assetMgmt.features} columns={3} />
+  <Footer t={t} />
+</Layout>

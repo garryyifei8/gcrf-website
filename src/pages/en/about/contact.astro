@@ -1,0 +1,43 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.about.contact.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/about/contact" />
+  <PageHero title={t.about.contact.title} subtitle={t.about.contact.subtitle} />
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div class="space-y-6 reveal">
+          {t.about.contact.addresses.map((addr, index) => (
+            <div class="bg-white border border-[var(--border-light)] rounded-xl p-6 hover:shadow-lg hover:border-[#5956E9] transition-all duration-300">
+              <h3 class="text-xl font-bold text-[var(--text-primary)] mb-3">{addr.name}</h3>
+              <p class="text-[var(--text-secondary)] leading-relaxed">{addr.address}</p>
+            </div>
+          ))}
+          <div class="bg-white border border-[var(--border-light)] rounded-xl p-6 hover:shadow-lg hover:border-[#5956E9] transition-all duration-300">
+            <h3 class="text-xl font-bold text-[var(--text-primary)] mb-3">{t.about.contact.phone.label}</h3>
+            <a href={`tel:${t.about.contact.phone.value}`} class="text-[#5956E9] hover:underline text-lg font-medium">{t.about.contact.phone.value}</a>
+          </div>
+          <div class="bg-white border border-[var(--border-light)] rounded-xl p-6 hover:shadow-lg hover:border-[#5956E9] transition-all duration-300">
+            <h3 class="text-xl font-bold text-[var(--text-primary)] mb-3">{t.about.contact.website.label}</h3>
+            <a href={`https://${t.about.contact.website.value}`} target="_blank" rel="noopener noreferrer" class="text-[#5956E9] hover:underline text-lg font-medium">{t.about.contact.website.value}</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <form class="bg-white border border-[var(--border-light)] rounded-xl p-8 space-y-6">
+            <div><label for="name" class="block text-sm font-medium text-[var(--text-primary)] mb-2">{t.about.contact.form.name}</label><input type="text" id="name" name="name" placeholder={t.about.contact.form.namePlaceholder} class="w-full px-4 py-3 bg-[var(--bg-secondary)] border border-[var(--border-default)] rounded-lg text-[var(--text-primary)] placeholder-[var(--text-muted)] focus:outline-none focus:border-[#5956E9] transition-colors" /></div>
+            <div><label for="email" class="block text-sm font-medium text-[var(--text-primary)] mb-2">{t.about.contact.form.email}</label><input type="email" id="email" name="email" placeholder={t.about.contact.form.emailPlaceholder} class="w-full px-4 py-3 bg-[var(--bg-secondary)] border border-[var(--border-default)] rounded-lg text-[var(--text-primary)] placeholder-[var(--text-muted)] focus:outline-none focus:border-[#5956E9] transition-colors" /></div>
+            <div><label for="message" class="block text-sm font-medium text-[var(--text-primary)] mb-2">{t.about.contact.form.message}</label><textarea id="message" name="message" rows="5" placeholder={t.about.contact.form.messagePlaceholder} class="w-full px-4 py-3 bg-[var(--bg-secondary)] border border-[var(--border-default)] rounded-lg text-[var(--text-primary)] placeholder-[var(--text-muted)] focus:outline-none focus:border-[#5956E9] transition-colors resize-none"></textarea></div>
+            <button type="submit" class="w-full px-8 py-4 bg-[#5956E9] text-white rounded-lg font-bold hover:bg-[#4845d1] transition-all shadow-colored hover:shadow-lg">{t.about.contact.form.submit}</button>
+            <p class="text-sm text-[var(--text-muted)] text-center">{t.about.contact.form.notice}</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Footer t={t} />
+</Layout>

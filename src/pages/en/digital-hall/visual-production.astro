@@ -1,0 +1,28 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.digitalHall.visualProd.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/digital-hall/visual-production" />
+  <PageHero title={t.digitalHall.visualProd.title} subtitle={t.digitalHall.visualProd.subtitle} />
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        {t.digitalHall.visualProd.items.map((item, index) => {
+          const gradients = ['bg-[#5956E9]', 'bg-[#FF6B6B]', 'bg-[#10B981]', 'bg-[#FFD93D]'];
+          return (
+            <div class="reveal group bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] rounded-xl p-8 transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+              <div class="mb-4 flex items-center justify-center w-12 h-12 rounded-xl text-white" class:list={[gradients[index % 4]]}><div class="w-3 h-3 rounded-full bg-white"></div></div>
+              <h3 class="text-xl font-bold text-[var(--text-primary)] mb-3 group-hover:text-[#5956E9] transition-colors">{item.name}</h3>
+              <p class="text-[var(--text-secondary)] leading-relaxed">{item.description}</p>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+  <Footer t={t} />
+</Layout>

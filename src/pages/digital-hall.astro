@@ -1,0 +1,125 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import PageHero from '../components/PageHero.astro';
+import FeatureSection from '../components/FeatureSection.astro';
+import CaseGrid from '../components/CaseGrid.astro';
+import Footer from '../components/Footer.astro';
+import t from '../i18n/zh.json';
+---
+
+<Layout title={`${t.digitalHall.hero.title} - ${t.nav.logo}`} lang="zh">
+  <Navbar t={t} currentPath="/digital-hall" />
+
+  <PageHero
+    title={t.digitalHall.hero.title}
+    subtitle={t.digitalHall.hero.subtitle}
+    description={t.digitalHall.hero.description}
+  />
+
+  <!-- Full Scene Service -->
+  <section id="fullscene" class="section-py bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="mb-4 reveal">
+          <span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">{t.digitalHall.fullScene.subtitle}</span>
+        </div>
+        <h2 class="text-[var(--text-primary)] mb-4 reveal">{t.digitalHall.fullScene.title}</h2>
+        <p class="text-lg text-[var(--text-secondary)] reveal">{t.digitalHall.fullScene.description}</p>
+      </div>
+
+      <!-- Service Chain -->
+      <div class="mb-16">
+        <div class="hidden md:flex items-center justify-between gap-4">
+          {t.digitalHall.fullScene.serviceChain.map((service, index) => (
+            <>
+              <div class="reveal flex-1 bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] rounded-xl p-6 text-center transition-all duration-300">
+                <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center rounded-full bg-gradient-primary text-white font-bold text-lg">{index + 1}</div>
+                <h3 class="text-lg font-bold text-[var(--text-primary)] mb-2">{service.name}</h3>
+                <p class="text-sm text-[var(--text-secondary)]">{service.description}</p>
+              </div>
+              {index < t.digitalHall.fullScene.serviceChain.length - 1 && (
+                <svg class="w-8 h-8 text-[#5956E9] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+              )}
+            </>
+          ))}
+        </div>
+        <div class="md:hidden space-y-4">
+          {t.digitalHall.fullScene.serviceChain.map((service, index) => (
+            <div class="reveal bg-white border-2 border-[#EEEEF2] rounded-xl p-6">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-primary text-white font-bold flex-shrink-0">{index + 1}</div>
+                <div>
+                  <h3 class="text-lg font-bold text-[var(--text-primary)] mb-1">{service.name}</h3>
+                  <p class="text-sm text-[var(--text-secondary)]">{service.description}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Scene Types -->
+      <div>
+        <h3 class="text-2xl font-bold text-[var(--text-primary)] mb-8 text-center reveal">应用场景</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {t.digitalHall.fullScene.sceneTypes.map((scene, index) => (
+            <div class="reveal bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] rounded-xl p-6 transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+              <h4 class="text-xl font-bold text-[var(--text-primary)] mb-2">{scene.name}</h4>
+              <p class="text-[var(--text-secondary)]">{scene.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Asset Management -->
+  <FeatureSection
+    id="asset"
+    title={t.digitalHall.assetMgmt.title}
+    subtitle={t.digitalHall.assetMgmt.subtitle}
+    description={t.digitalHall.assetMgmt.description}
+    features={t.digitalHall.assetMgmt.features}
+    columns={3}
+    bgAlt={true}
+  />
+
+  <!-- Visual Production -->
+  <section id="visual" class="section-py bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-16 max-w-3xl mx-auto">
+        <div class="mb-4 reveal">
+          <span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">{t.digitalHall.visualProd.subtitle}</span>
+        </div>
+        <h2 class="text-[var(--text-primary)] reveal">{t.digitalHall.visualProd.title}</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        {t.digitalHall.visualProd.items.map((item, index) => {
+          const gradients = ['bg-[#5956E9]', 'bg-[#FF6B6B]', 'bg-[#10B981]', 'bg-[#FFD93D]'];
+          return (
+            <div class="reveal group bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] rounded-xl p-8 transition-all duration-300" style={`animation-delay:${index*100}ms`}>
+              <div class="mb-4 flex items-center justify-center w-12 h-12 rounded-xl text-white" class:list={[gradients[index % 4]]}>
+                <div class="w-3 h-3 rounded-full bg-white"></div>
+              </div>
+              <h3 class="text-xl font-bold text-[var(--text-primary)] mb-3 group-hover:text-[#5956E9] transition-colors">{item.name}</h3>
+              <p class="text-[var(--text-secondary)] leading-relaxed">{item.description}</p>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <CaseGrid
+    title={t.digitalHall.cases.title}
+    subtitle={t.digitalHall.cases.subtitle}
+    items={t.digitalHall.cases.items}
+    bgAlt={true}
+  />
+
+  <Footer t={t} />
+</Layout>

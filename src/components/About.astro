@@ -1,0 +1,94 @@
+---
+interface Props {
+  t: any;
+}
+const { t } = Astro.props;
+---
+
+<section id="about" class="py-20 bg-gray-950">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Title -->
+    <div class="text-center mb-16 reveal">
+      <h2 class="text-4xl sm:text-5xl font-bold mb-4">
+        <span class="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">
+          {t.about.title}
+        </span>
+      </h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="grid md:grid-cols-2 gap-12 mb-20">
+      <!-- Left: Description -->
+      <div class="reveal">
+        <p class="text-lg text-gray-300 leading-relaxed mb-6">
+          {t.about.description}
+        </p>
+        <p class="text-lg text-gray-400 leading-relaxed">
+          {t.about.mission}
+        </p>
+      </div>
+
+      <!-- Right: Stats -->
+      <div class="grid grid-cols-2 gap-6 reveal">
+        {t.about.stats.map((stat: any) => (
+          <div class="bg-gradient-to-br from-gray-900 to-gray-800 p-6 rounded-xl border border-blue-500/20 hover:border-blue-500/50 transition-all hover:scale-105">
+            <div class="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent mb-2">
+              {stat.value}
+            </div>
+            <div class="text-gray-400">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="reveal">
+      <h3 class="text-2xl sm:text-3xl font-bold text-center mb-12 text-gray-200">
+        {t.about.timeline.title}
+      </h3>
+
+      <!-- Desktop Timeline (horizontal) -->
+      <div class="hidden md:block relative">
+        <div class="absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-blue-500/20 via-purple-500/50 to-blue-500/20 transform -translate-y-1/2"></div>
+
+        <div class="grid grid-cols-4 gap-4">
+          {t.about.timeline.items.map((item: any, index: number) => (
+            <div class="relative">
+              <!-- Node -->
+              <div class="flex flex-col items-center">
+                <div class="w-4 h-4 bg-blue-500 rounded-full border-4 border-gray-950 mb-4 relative z-10 shadow-lg shadow-blue-500/50"></div>
+
+                <!-- Content -->
+                <div class="bg-gray-900/80 backdrop-blur-sm p-4 rounded-lg border border-gray-800 hover:border-blue-500/50 transition-all">
+                  <div class="text-xl font-bold text-blue-400 mb-2">{item.year}</div>
+                  <p class="text-sm text-gray-300">{item.event}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Mobile Timeline (vertical) -->
+      <div class="md:hidden relative">
+        <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500/20 via-purple-500/50 to-blue-500/20"></div>
+
+        <div class="space-y-8">
+          {t.about.timeline.items.map((item: any) => (
+            <div class="relative pl-12">
+              <!-- Node -->
+              <div class="absolute left-2 top-2 w-4 h-4 bg-blue-500 rounded-full border-4 border-gray-950 shadow-lg shadow-blue-500/50"></div>
+
+              <!-- Content -->
+              <div class="bg-gray-900/80 backdrop-blur-sm p-4 rounded-lg border border-gray-800 hover:border-blue-500/50 transition-all">
+                <div class="text-xl font-bold text-blue-400 mb-2">{item.year}</div>
+                <p class="text-sm text-gray-300">{item.event}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

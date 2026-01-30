@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import PageHero from '../components/PageHero.astro';
+import FeatureSection from '../components/FeatureSection.astro';
+import CaseGrid from '../components/CaseGrid.astro';
+import Footer from '../components/Footer.astro';
+import t from '../i18n/zh.json';
+---
+
+<Layout title={`${t.ai.hero.title} - ${t.nav.logo}`} lang="zh">
+  <Navbar t={t} currentPath="/ai" />
+
+  <PageHero
+    title={t.ai.hero.title}
+    subtitle={t.ai.hero.subtitle}
+    description={t.ai.hero.description}
+  />
+
+  <!-- Digital Human -->
+  <section class="bg-white pt-12 pb-0">
+    <div class="container-custom">
+      <div class="reveal rounded-xl overflow-hidden shadow-lg max-w-4xl mx-auto">
+        <img src="/images/ai/digital-human.svg" alt="AI数字人" class="w-full h-64 object-cover" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <FeatureSection
+    id="digital-human"
+    title={t.ai.digitalHuman.title}
+    subtitle={t.ai.digitalHuman.subtitle}
+    description={t.ai.digitalHuman.description}
+    features={t.ai.digitalHuman.features}
+    columns={4}
+  />
+
+  <!-- AI Content Platform -->
+  <section class="bg-[var(--bg-secondary)] pt-12 pb-0">
+    <div class="container-custom">
+      <div class="reveal rounded-xl overflow-hidden shadow-lg max-w-4xl mx-auto">
+        <img src="/images/ai/aigc-platform.svg" alt="AIGC内容平台" class="w-full h-64 object-cover" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <FeatureSection
+    id="ai-content"
+    title={t.ai.aiContent.title}
+    subtitle={t.ai.aiContent.subtitle}
+    description={t.ai.aiContent.description}
+    features={t.ai.aiContent.features}
+    columns={4}
+    bgAlt={true}
+  />
+
+  <!-- AI Smart Terminal -->
+  <section class="bg-white pt-12 pb-0">
+    <div class="container-custom">
+      <div class="reveal rounded-xl overflow-hidden shadow-lg max-w-4xl mx-auto">
+        <img src="/images/ai/smart-terminal.svg" alt="AI智能终端" class="w-full h-64 object-cover" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <FeatureSection
+    id="ai-terminal"
+    title={t.ai.aiTerminal.title}
+    subtitle={t.ai.aiTerminal.subtitle}
+    description={t.ai.aiTerminal.description}
+    features={t.ai.aiTerminal.products}
+    columns={3}
+  />
+
+  <!-- Cases -->
+  <CaseGrid
+    title={t.ai.cases.title}
+    subtitle={t.ai.cases.subtitle}
+    items={t.ai.cases.items}
+  />
+
+  <Footer t={t} />
+</Layout>

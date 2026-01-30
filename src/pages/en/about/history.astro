@@ -1,0 +1,49 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Navbar from '../../../components/Navbar.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Footer from '../../../components/Footer.astro';
+import t from '../../../i18n/en.json';
+---
+<Layout title={`${t.about.timeline.title} - ${t.nav.logo}`} lang="en">
+  <Navbar t={t} currentPath="/en/about/history" />
+  <PageHero title={t.about.timeline.title} subtitle={t.about.timeline.subtitle} />
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="hidden md:block reveal">
+        <div class="flex justify-between items-start gap-4">
+          {t.about.timeline.items.map((item, index) => (
+            <div class="flex-1 relative">
+              <div class="flex flex-col items-center">
+                <div class="w-4 h-4 rounded-full bg-gradient-primary mb-4"></div>
+                <div class="w-px h-24 bg-gradient-to-b from-[#5956E9]/50 to-transparent"></div>
+              </div>
+              <div class="mt-8 text-center">
+                <div class="text-2xl font-bold text-[#5956E9] mb-3">{item.year}</div>
+                <p class="text-sm text-[var(--text-secondary)] leading-relaxed">{item.event}</p>
+              </div>
+              {index < t.about.timeline.items.length - 1 && (
+                <div class="absolute top-2 left-1/2 w-full h-0.5 bg-gradient-to-r from-[#5956E9]/50 to-[#FF6B6B]/50"></div>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="md:hidden space-y-8">
+        {t.about.timeline.items.map((item, index) => (
+          <div class="reveal flex gap-4" style={`animation-delay:${index*100}ms`}>
+            <div class="flex flex-col items-center flex-shrink-0">
+              <div class="w-4 h-4 rounded-full bg-gradient-primary"></div>
+              {index < t.about.timeline.items.length - 1 && (<div class="w-0.5 h-full bg-gradient-to-b from-[#5956E9]/50 to-[#FF6B6B]/50 mt-2"></div>)}
+            </div>
+            <div class="flex-1 pb-8">
+              <div class="text-xl font-bold text-[#5956E9] mb-2">{item.year}</div>
+              <p class="text-sm text-[var(--text-secondary)] leading-relaxed">{item.event}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Footer t={t} />
+</Layout>

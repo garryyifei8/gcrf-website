@@ -1,0 +1,31 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import PageHero from '../../components/PageHero.astro';
+import Footer from '../../components/Footer.astro';
+import t from '../../i18n/zh.json';
+---
+
+<Layout title={`${t.education.k12Platform.title} - ${t.nav.logo}`} lang="zh">
+  <Navbar t={t} currentPath="/education/k12-platform" />
+
+  <PageHero
+    title={t.education.k12Platform.title}
+    subtitle={t.education.k12Platform.subtitle}
+    description={t.education.k12Platform.description}
+  />
+
+  <section class="section-py bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {t.education.k12Platform.features.map((feat, index) => (
+          <div class="reveal p-6 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300 text-center" style={`animation-delay:${index*100}ms`}>
+            <p class="text-[var(--text-primary)] font-semibold">{feat}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Footer t={t} />
+</Layout>

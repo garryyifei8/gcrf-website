@@ -1,0 +1,373 @@
+{
+  "nav": {
+    "logo": "国创睿峰",
+    "items": [
+      { "label": "首页", "href": "/" },
+      { "label": "数字展馆", "href": "/digital-hall", "children": [
+        { "label": "全场景服务", "href": "/digital-hall/full-scene" },
+        { "label": "文博数字化资产管理", "href": "/digital-hall/asset-management" },
+        { "label": "数字视觉制作", "href": "/digital-hall/visual-production" },
+        { "label": "展馆案例", "href": "/digital-hall/cases" }
+      ]},
+      { "label": "数字化教育", "href": "/education", "children": [
+        { "label": "AR/VR绘本系列", "href": "/education/arvr-books" },
+        { "label": "K12教学平台", "href": "/education/k12-platform" },
+        { "label": "VR教室", "href": "/education/vr-classroom" },
+        { "label": "教育案例", "href": "/education/cases" }
+      ]},
+      { "label": "数字化平台", "href": "/platform", "children": [
+        { "label": "智慧博物馆物联网平台", "href": "/platform/iot" },
+        { "label": "数字融媒文化平台", "href": "/platform/media" },
+        { "label": "数字博物馆平台", "href": "/platform/museum" },
+        { "label": "平台案例", "href": "/platform/cases" }
+      ]},
+      { "label": "AI应用", "href": "/ai", "children": [
+        { "label": "数字人", "href": "/ai/digital-human" },
+        { "label": "AI内容平台", "href": "/ai/content" },
+        { "label": "AI智能终端", "href": "/ai/terminal" },
+        { "label": "AI案例", "href": "/ai/cases" }
+      ]},
+      { "label": "关于我们", "href": "/about", "children": [
+        { "label": "公司简介", "href": "/about/profile" },
+        { "label": "发展历程", "href": "/about/history" },
+        { "label": "合作伙伴", "href": "/about/partners" },
+        { "label": "联系我们", "href": "/about/contact" }
+      ]}
+    ],
+    "lang": "EN",
+    "langHref": "/en"
+  },
+  "home": {
+    "hero": {
+      "title": "数字视觉全场景专家",
+      "subtitle": "深圳国创睿峰科技有限公司",
+      "description": "科技赋能，共创视觉新体验。专注数字视觉科技，为政企提供全场景沉浸式解决方案。",
+      "cta1": "联系我们",
+      "cta1Href": "/about#contact",
+      "cta2": "了解更多",
+      "cta2Href": "/about"
+    },
+    "businessOverview": {
+      "title": "核心业务",
+      "subtitle": "CORE BUSINESS",
+      "items": [
+        {
+          "name": "数字展馆",
+          "nameEn": "Digital Exhibition Hall",
+          "description": "第四代智能展馆概念，引领中国展馆变革5.0云时代，提供全链条服务。",
+          "href": "/digital-hall",
+          "icon": "building"
+        },
+        {
+          "name": "数字化教育",
+          "nameEn": "Digital Education",
+          "description": "全球首套AR/VR绘本，K12教学平台，VR教室覆盖2000+案例。",
+          "href": "/education",
+          "icon": "book"
+        },
+        {
+          "name": "数字化平台",
+          "nameEn": "Digital Platform",
+          "description": "智慧博物馆物联网、数字融媒文化、数字博物馆三大平台。",
+          "href": "/platform",
+          "icon": "platform"
+        },
+        {
+          "name": "AI应用",
+          "nameEn": "AI Applications",
+          "description": "数字人、AIGC内容平台、AI智能终端，赋能数字视觉新未来。",
+          "href": "/ai",
+          "icon": "ai"
+        }
+      ]
+    },
+    "featuredCases": {
+      "title": "精选案例",
+      "subtitle": "FEATURED CASES",
+      "items": [
+        { "name": "四川两弹城博物馆", "tag": "数字展馆", "description": "省市县重点文化建设项目，布展面积11000㎡，获十大精品奖", "image": "/images/cases/two-bombs-museum.jpg" },
+        { "name": "大潮起珠江展览馆", "tag": "数字展馆", "description": "展线全长1305米，3234展项展现广东改革开放40年成就", "image": "/images/cases/great-wave-pearl-river.jpg" },
+        { "name": "VR小学科普教室", "tag": "数字教育", "description": "依托VR技术打造现代化教学空间，聚焦理化生学科实验教学", "image": "/images/cases/vr-science-classroom.jpg" },
+        { "name": "南京江心洲生态科技岛", "tag": "数字平台", "description": "全域孪生物联，实现物理园区与虚拟孪生园区全数字化管理", "image": "/images/cases/nanjing-eco-island.jpg" }
+      ],
+      "viewAll": "查看更多案例"
+    }
+  },
+  "digitalHall": {
+    "hero": {
+      "title": "数字展馆",
+      "subtitle": "DIGITAL EXHIBITION HALL",
+      "description": "引领中国展馆变革5.0云时代，开创智能展馆「云」展览先河"
+    },
+    "fullScene": {
+      "title": "全场景服务",
+      "subtitle": "FULL-SCENARIO SERVICE",
+      "description": "率先提出将智能展馆、节能展馆、多功能展馆整合为一体的第四代展馆概念。打造科技感、互动感、未来感的展览创意特点，使展馆可生长，更具生命力。",
+      "serviceChain": [
+        { "name": "策划设计", "description": "展馆主题策划与空间创意设计" },
+        { "name": "数字内容", "description": "三维动画、影视特效、交互内容制作" },
+        { "name": "多媒体集成", "description": "声光电设备选型、系统集成与调试" },
+        { "name": "空间呈现", "description": "展陈施工、装饰装修与场景搭建" },
+        { "name": "软件系统", "description": "展馆管理系统、互动软件开发" }
+      ],
+      "sceneTypes": [
+        { "name": "企业馆", "description": "为企业宣传品牌和历史而设立的展馆" },
+        { "name": "纪念馆", "description": "以纪念历史或人物为主题，利用科技手段呈现" },
+        { "name": "博物馆", "description": "以数字科技展示更丰富生动的博物馆研究成果" },
+        { "name": "规划馆", "description": "第五代规划馆，成为政府与社会沟通的桥梁" },
+        { "name": "科技馆", "description": "以沉浸式、体验性、互动参与方式激发科学兴趣" },
+        { "name": "美术馆", "description": "以视觉艺术为中心，兼具推广与文化教育功能" }
+      ]
+    },
+    "assetMgmt": {
+      "title": "文博数字化资产管理",
+      "subtitle": "DIGITAL ASSET MANAGEMENT",
+      "description": "为博物馆数字资源进行规范化、科学化的二次加工和管理，使之成为具有博物馆特色的数字资产。",
+      "features": [
+        { "name": "RFID自动统计", "description": "对文物库存检验、入库、出库、调拨等各环节数据进行自动化采集" },
+        { "name": "先进的技术", "description": "借助互联网技术及三维扫描设备对每件文物建立数字化档案" },
+        { "name": "智能密集存储柜", "description": "集手动、电动、计算机控制于一体，含温湿度实时监测" },
+        { "name": "专业的团队", "description": "从文物数字化信息采集、3D扫描、文化宣传运营等一站式方案" },
+        { "name": "自主研发", "description": "拥有自主知识产权的无线传感器终端、无线位置提醒器等硬件" },
+        { "name": "扩展性强", "description": "系统可无缝集成，并可对接政府层面管理平台纳入统一管理" }
+      ]
+    },
+    "visualProd": {
+      "title": "数字视觉制作",
+      "subtitle": "DIGITAL VISION",
+      "items": [
+        { "name": "交互科技", "description": "通过感应人体动作、声音、温度等与画面中的数字内容进行人机交互，创造极具视觉冲击力的数字互动场景。" },
+        { "name": "虚拟仿真", "description": "VR、AR、MR技术，创建和体验虚拟世界的计算机系统，实现沉浸式体验。" },
+        { "name": "场景建设", "description": "使用全息技术营造沉浸感，享受声光影的视觉冲击，可针对特殊需求定制场景。" },
+        { "name": "影视动漫", "description": "涉及三维动画、影视广告、宣传片、特效合成等，广泛采用高难度数字视觉技术。" }
+      ]
+    },
+    "cases": {
+      "title": "展馆案例",
+      "subtitle": "EXHIBITION CASES",
+      "items": [
+        { "name": "四川两弹城博物馆", "tag": "博物馆", "description": "省市县重点文化建设项目，布展面积11000㎡，2024年正式开放，获十大精品奖", "image": "/images/cases/two-bombs-museum.jpg" },
+        { "name": "邓稼先诞辰100周年主题展", "tag": "纪念馆", "description": "通过四段人生图景缅怀邓稼先院士为国铸盾的丰功伟绩", "image": "/images/cases/deng-jiaxian.jpg" },
+        { "name": "大潮起珠江展览馆", "tag": "规划馆", "description": "展线全长1305米，展陈面积6300㎡，3234展项展现广东改革开放40年成就", "image": "/images/cases/great-wave-pearl-river.jpg" },
+        { "name": "新疆喀什援疆成就展", "tag": "纪念馆", "description": "2000㎡展陈面积，融合智能机器人讲解与多媒体技术", "image": "/images/cases/kashgar-exhibition.jpg" },
+        { "name": "深圳大鹏国家地质博物馆", "tag": "博物馆", "description": "珠三角唯一国家级地质类景区，采用多媒体、幻影成像、裸眼3D等高科技手法", "image": "/images/cases/dapeng-geological.jpg" },
+        { "name": "古汉中药数字展馆", "tag": "科技馆", "description": "第三届湖南旅发大会重点项目，2个独创、4个全国首创数字元宇宙创意科技", "image": "/images/cases/guhan-tcm.jpg" },
+        { "name": "绵阳三线建设博物馆", "tag": "博物馆", "description": "川渝地区精神力量丰碑，两弹一星精神科普宣教基地", "image": "/images/cases/mianyang-museum.jpg" },
+        { "name": "珠海港湾一号展示厅", "tag": "规划馆", "description": "以'高新'为布展线索，展现高新区城市发展历程", "image": "/images/cases/zhuhai-port-bay.jpg" },
+        { "name": "梅河口电商产业园", "tag": "企业馆", "description": "打造集研发创新、产业孵化等功能为一体的现代科创综合体", "image": "/images/cases/meihekou-ecommerce.jpg" },
+        { "name": "文化润疆青少年体验馆", "tag": "科技馆", "description": "设置国文国语、国学经典、科学技术等七个展厅" },
+        { "name": "珠澳法治研究基地展厅", "tag": "纪念馆", "description": "运用元宇宙交互技术，实现全感官沉浸式体验", "image": "/images/cases/zhuhai-law-base.jpg" },
+        { "name": "南平市城市规划展示馆", "tag": "规划馆", "description": "武夷新区'天圆地方'城市规划展示", "image": "/images/cases/nanping-planning.jpg" }
+      ]
+    }
+  },
+  "education": {
+    "hero": {
+      "title": "数字化教育",
+      "subtitle": "DIGITAL EDUCATION",
+      "description": "科技赋能教育，打造沉浸式学习新体验"
+    },
+    "arvrBooks": {
+      "title": "AR/VR绘本系列",
+      "subtitle": "沉浸式体验、趣味化学习",
+      "description": "全球首套AR/VR绘本，产品包含绘本图书与VR眼镜，配合APP可实现AR/VR沉浸式互动阅读，激发孩子想象力，提升专注力与学习兴趣。通过科技与绘本融合，打造更生动的阅读体验，促进儿童主动探索与全面发展。先后推出太空穿越科普绘本、危难求生安全知识绘本，累计销量10万余册。",
+      "features": ["全球首套AR/VR绘本", "含VR眼镜+APP", "沉浸式互动阅读", "累计销量10万+册"]
+    },
+    "k12Platform": {
+      "title": "K12 AR/VR教学平台",
+      "subtitle": "资源集中、智能分发",
+      "description": "实现优质AR/VR课程的集中存储、智能分发与动态更新，支持教师按需调用、灵活组合教学内容，促进教学资源均衡与高效流转。借助科技赋能教育平台，为个性化学习与学生综合素质发展提供可持续的数字化支撑。",
+      "features": ["课程集中存储", "智能分发更新", "教师按需调用", "个性化学习支撑"]
+    },
+    "vrClassroom": {
+      "title": "中小学VR教室",
+      "subtitle": "45-55人VR教室方案",
+      "description": "中小学VR教室配备沉浸式设备与互动课程，让学生在虚拟场景中探索知识。沉浸式VR互动终端教室包括头戴式VR眼镜、交互智能平板教师端、VR教学资源、VR播控系统等。VR同步播控系统无需繁杂操作，教师仅通过移动平板即可控制，同步播控系统支持多达200台设备同时播放。",
+      "features": ["沉浸式VR设备", "智能平板教师端", "同步播控系统", "支持200台设备"]
+    },
+    "stats": {
+      "title": "数据亮点",
+      "items": [
+        { "value": "2000+", "label": "落地案例" },
+        { "value": "600+", "label": "VR教室" },
+        { "value": "100+", "label": "VR党建" },
+        { "value": "350+", "label": "VR图书馆" },
+        { "value": "450+", "label": "VR心理" }
+      ]
+    },
+    "cases": {
+      "title": "教育案例",
+      "subtitle": "EDUCATION CASES",
+      "items": [
+        { "name": "AR/VR绘本系列", "tag": "AR/VR绘本", "description": "全球首套AR/VR绘本，太空穿越科普、危难求生安全知识系列，累计销量10万余册", "image": "/images/cases/arvr-books-case.jpg" },
+        { "name": "VR小学科普教室", "tag": "VR教室", "description": "面向小学生打造的沉浸式科学教育空间，涵盖生命科学、物质科学、地球与宇宙等领域", "image": "/images/cases/vr-science-classroom.jpg" },
+        { "name": "山东晖城中学VR实验课堂", "tag": "VR教室", "description": "紧扣中小学课程标准，覆盖基础实验、拓展探究及中考高频实验", "image": "/images/cases/huicheng-school.jpg" },
+        { "name": "郑州某部队中学VR党史教室", "tag": "VR党建", "description": "集沉浸式体验、互动学习与国防教育于一体的现代化红色教育空间", "image": "/images/cases/military-vr-party.jpg" }
+      ]
+    }
+  },
+  "platform": {
+    "hero": {
+      "title": "数字化平台",
+      "subtitle": "DIGITAL PLATFORM",
+      "description": "智慧管理、数字化传播，赋能文博与文旅行业数字化转型"
+    },
+    "iotPlatform": {
+      "title": "智慧博物馆物联网平台",
+      "subtitle": "科技赋能·让文物「活」起来",
+      "description": "集成环境监测、智能安防、文物溯源等功能，通过物联网技术实现博物馆全域智能化管理。",
+      "features": [
+        { "name": "智能环境监测", "description": "实时监测温湿度、光照、空气质量，联动设备自动调节" },
+        { "name": "全域安防联动", "description": "集成视频监控、入侵报警、电子巡更，异常毫秒级响应" },
+        { "name": "文物智慧管理", "description": "为每件文物赋予唯一'身份证'，全流程数字化管理" },
+        { "name": "技术成熟", "description": "物联网、大数据、AI等技术为平台功能提供坚实基础" }
+      ]
+    },
+    "mediaPlatform": {
+      "title": "数字融媒文化平台",
+      "subtitle": "融聚文化·智联未来",
+      "description": "汇聚图文音视频等多元内容，借助智能算法实现一键生产与精准推送。",
+      "features": [
+        { "name": "智能内容生产", "description": "AI赋能内容创作、快速剪辑与多形态生成" },
+        { "name": "全域融合传播", "description": "整合全平台资源，一次生产多端分发" },
+        { "name": "精准数据分析", "description": "深度挖掘用户数据，构建精准画像" },
+        { "name": "政务服务集成", "description": "整合政务发布、政策解读、民意征集等一站式平台" }
+      ]
+    },
+    "museumPlatform": {
+      "title": "数字博物馆平台",
+      "subtitle": "博物馆领域的「数字中枢」",
+      "description": "建立博物馆领域的数字中枢，管好数字资产，用好数字资产，赋能博物馆在物理与数字双重空间里实现文化内容的深度管理、创新传播与可持续价值衍生。",
+      "capabilities": [
+        { "name": "资产沉淀与标准化", "description": "建立博物馆数字资产的统一'档案馆'，实现规范化、结构化、可检索的管理" },
+        { "name": "策展与发布敏捷化", "description": "提供低门槛、可视化工具，快速组装并发布线上展览与互动体验" },
+        { "name": "体验融合与智能化", "description": "打通线上线下参观流，利用AIGC技术转化为丰富叙事内容" },
+        { "name": "内容生产增效", "description": "将AIGC深度集成至工作流，大幅降低内容生产成本与周期" }
+      ],
+      "specs": [
+        { "label": "高性能", "value": "大型3D模型在线加载<5秒，支持万人同时在线" },
+        { "label": "强安全", "value": "版权水印、分级权限、操作审计、异地备份" },
+        { "label": "强兼容", "value": "支持Web/iOS/Android，支持glTF/FBX/OBJ等3D格式" },
+        { "label": "开放性", "value": "提供API接口，对接藏品管理与票务系统" }
+      ]
+    },
+    "cases": {
+      "title": "平台案例",
+      "subtitle": "PLATFORM CASES",
+      "items": [
+        { "name": "金地集团", "tag": "企业平台", "description": "总资产约3348亿元，连续多年入选福布斯全球企业2000强", "image": "/images/cases/jindi-group.jpg" },
+        { "name": "左岸科技公园展厅", "tag": "智慧展厅", "description": "集科技展览与生态体验交融共生的复合型公园", "image": "/images/cases/zuoan-park.jpg" },
+        { "name": "南京江心洲生态科技岛", "tag": "智慧园区", "description": "全域孪生物联，实现'生态科技城，低碳智慧岛'", "image": "/images/cases/nanjing-eco-island.jpg" },
+        { "name": "中安消智慧园区", "tag": "智慧园区", "description": "智慧园区管理平台，实现访客授权、车辆预约、会议预定等", "image": "/images/cases/zhonganxiao-park.jpg" },
+        { "name": "乌鲁木齐米东区文明实践中心", "tag": "融媒平台", "description": "搭建分布式系统服务平台、资源服务平台、大数据决策系统" },
+        { "name": "遂宁康佳展厅", "tag": "智慧展厅", "description": "展厅规划与空间结构设计，施工深化与智能控制" }
+      ]
+    }
+  },
+  "ai": {
+    "hero": {
+      "title": "AI应用",
+      "subtitle": "AI APPLICATIONS",
+      "description": "以人工智能技术赋能数字视觉产业，开创智慧交互新时代"
+    },
+    "digitalHuman": {
+      "title": "数字人",
+      "subtitle": "AI Digital Human",
+      "description": "基于大语言模型与数字孪生技术打造的AI虚拟形象，具备自然语言理解、多语言实时交互、情感表达等能力。支持2D/3D两种形态，可广泛应用于展馆智慧导览、在线智能客服、品牌虚拟代言等场景。",
+      "features": [
+        { "name": "大模型驱动", "description": "基于大语言模型的自然语言理解与生成，支持多轮对话与知识问答" },
+        { "name": "多语言交互", "description": "支持中英日韩等多语言实时对话，语音合成自然流畅" },
+        { "name": "情感表达", "description": "面部表情、肢体动作与语境匹配，提供拟人化交互体验" },
+        { "name": "多场景部署", "description": "展馆导览、在线客服、品牌代言、直播带货等多场景灵活部署" }
+      ]
+    },
+    "aiContent": {
+      "title": "AI内容平台",
+      "subtitle": "AIGC Content Platform",
+      "description": "基于最新生成式AI技术构建的一站式内容生产平台，支持文本、图像、视频、3D模型等多模态内容智能生成，大幅提升展览、文博、教育等行业的内容生产效率。",
+      "features": [
+        { "name": "智能文案生成", "description": "一键生成展览解说词、宣传文案、新闻稿等多类型文本，支持风格与语气自定义" },
+        { "name": "AI视觉创作", "description": "基于文本描述自动生成海报、展板、宣传图等视觉素材，支持品牌风格一致性" },
+        { "name": "AI视频制作", "description": "自动生成展览宣传片、导览视频、短视频等，支持数字人出镜与智能剪辑" },
+        { "name": "AI辅助策展", "description": "基于展品数据与主题，智能推荐展陈布局、动线设计与内容编排方案" }
+      ]
+    },
+    "aiTerminal": {
+      "title": "AI智能终端",
+      "subtitle": "AI Smart Terminal",
+      "description": "集成AI能力的新一代智能硬件终端产品线，将大模型能力落地到具体使用场景，为展馆、校园、园区等提供智慧化交互体验。",
+      "products": [
+        { "name": "AI导览屏", "description": "大屏交互终端，集成AI问答、智能导航、多语言讲解等功能，部署于展馆入口与关键节点。触控交互+语音交互双模式，支持个性化参观路线推荐。" },
+        { "name": "智能问答一体机", "description": "基于RAG（检索增强生成）技术构建专业知识库，为访客提供精准的文物信息、展览内容等问答服务。支持语音与文字双通道交互。" },
+        { "name": "AR眼镜AI助手", "description": "新一代AR智能眼镜，实时叠加展品信息、历史场景还原、多语言翻译等增强现实内容。结合AI理解用户关注点，主动推送相关知识。" }
+      ]
+    },
+    "cases": {
+      "title": "AI案例",
+      "subtitle": "AI CASES",
+      "items": [
+        { "name": "某国家级博物馆AI数字人", "tag": "AI应用", "description": "多语言数字人导览，日均服务观众5000+人次" },
+        { "name": "某展览馆AIGC内容生成", "tag": "AI应用", "description": "自动生成500+展品解说词，大幅提升内容制作效率" },
+        { "name": "某校园AI学习终端部署", "tag": "AI应用", "description": "部署200+台AI学习终端，服务学生3万+人" },
+        { "name": "某企业展厅AI服务系统", "tag": "AI应用", "description": "智能接待访客，年均服务量10万+人次" }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "关于我们",
+      "subtitle": "ABOUT US",
+      "description": "数字视觉全场景专家，科技赋能共创视觉新体验"
+    },
+    "intro": {
+      "title": "公司简介",
+      "subtitle": "COMPANY PROFILE",
+      "description": "深圳国创睿峰科技有限公司于2017年成立于深圳，专注于数字视觉科技，为政企提供全场景沉浸式解决方案。公司一直以来以数字视觉技术为核心，聚焦沉浸式体验落地，重点深耕文旅、教育及政企视觉内容创建并提供全链条服务（从视觉创意策划、技术研发、场景落地、运维迭代一体化）。经过接近十余年的发展，公司已积累多项知识产权及经验，并获得各个行业客户的深度认可及持续化合作。",
+      "stats": [
+        { "value": "2017", "label": "公司成立" },
+        { "value": "10年+", "label": "行业经验" },
+        { "value": "2000+", "label": "落地案例" },
+        { "value": "100+", "label": "合作伙伴" }
+      ]
+    },
+    "timeline": {
+      "title": "发展历程",
+      "subtitle": "DEVELOPMENT HISTORY",
+      "items": [
+        { "year": "2017-2018", "event": "出版全球第一套AR/VR绘本；K12 AR/VR教学平台发布；完成多个学校VR教室交付" },
+        { "year": "2019-2021", "event": "数字展馆体系搭建；首批数字展馆成功交付" },
+        { "year": "2021-2022", "event": "智慧博物馆平台上线；数字融媒体平台上线并完成试运行" },
+        { "year": "2024", "event": "数字文博体系5D影院、全息展柜上线；首个全栈服务博物馆开馆，获得广泛关注" },
+        { "year": "2025", "event": "四川省两弹城博物馆获十大精品奖；数字博物馆内容平台开始内测" }
+      ]
+    },
+    "partners": {
+      "title": "合作伙伴",
+      "subtitle": "COOPERATIVE PARTNER"
+    },
+    "contact": {
+      "title": "联系我们",
+      "subtitle": "CONTACT US",
+      "addresses": [
+        { "name": "集团总部", "address": "广东省深圳市福田区保税区深福保科技工业园B栋6层" },
+        { "name": "西南事业部", "address": "四川省成都市锦江区环岛路1288号复地·金融岛湾流锦宫1栋6层" }
+      ],
+      "phone": { "label": "联系电话", "value": "18030477779" },
+      "website": { "label": "公司网址", "value": "www.szsdhjt.com" },
+      "form": {
+        "name": "姓名",
+        "namePlaceholder": "请输入您的姓名",
+        "email": "邮箱",
+        "emailPlaceholder": "请输入您的邮箱",
+        "message": "留言",
+        "messagePlaceholder": "请输入您的留言",
+        "submit": "提交留言",
+        "notice": "提交后我们将尽快与您联系"
+      }
+    }
+  },
+  "footer": {
+    "companyName": "国创睿峰科技",
+    "copyright": "© 2025 深圳国创睿峰科技有限公司 版权所有"
+  }
+}

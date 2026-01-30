@@ -1,0 +1,61 @@
+---
+interface Props {
+  id?: string;
+  title: string;
+  subtitle?: string;
+  description?: string;
+  features: Array<{ name: string; description: string }>;
+  columns?: number;
+  bgAlt?: boolean;
+}
+const { id, title, subtitle, description, features, columns = 3, bgAlt = false } = Astro.props;
+
+const gradients = ['bg-[#5956E9]', 'bg-[#FF6B6B]', 'bg-[#10B981]', 'bg-[#FFD93D]'];
+const gridClass = columns === 4 ? 'lg:grid-cols-4' : columns === 2 ? 'lg:grid-cols-2' : 'lg:grid-cols-3';
+---
+
+<section id={id} class:list={['section-py relative', bgAlt ? 'bg-[var(--bg-secondary)]' : 'bg-white']}>
+  <div class="container-custom relative z-10">
+    <!-- Section Header -->
+    <div class="text-center mb-16 max-w-3xl mx-auto">
+      {subtitle && (
+        <div class="mb-4 reveal">
+          <span class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-primary text-white text-sm font-semibold shadow-colored">
+            {subtitle}
+          </span>
+        </div>
+      )}
+      <h2 class="text-[var(--text-primary)] mb-4 reveal">{title}</h2>
+      {description && (
+        <p class="text-lg text-[var(--text-secondary)] reveal">{description}</p>
+      )}
+    </div>
+
+    <!-- Feature Cards Grid -->
+    <div class:list={['grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8', gridClass]}>
+      {features.map((feature, index) => (
+        <div
+          class="reveal group h-full"
+          style={`animation-delay: ${index * 100}ms`}
+        >
+          <div class="relative h-full p-8 rounded-xl bg-white border-2 border-[#EEEEF2] hover:border-[#5956E9] transition-all duration-300">
+            <!-- Icon -->
+            <div class="mb-5">
+              <div class:list={['inline-flex items-center justify-center w-16 h-16 rounded-xl text-white group-hover:scale-110 transition-transform duration-300', gradients[index % 4]]}>
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+              </div>
+            </div>
+            <!-- Title -->
+            <h3 class="text-xl font-bold text-[var(--text-primary)] mb-3 group-hover:text-[#5956E9] transition-colors duration-300">
+              {feature.name}
+            </h3>
+            <!-- Description -->
+            <p class="text-[var(--text-secondary)] leading-relaxed">{feature.description}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

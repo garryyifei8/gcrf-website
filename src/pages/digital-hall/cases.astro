@@ -1,0 +1,25 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import PageHero from '../../components/PageHero.astro';
+import CaseGrid from '../../components/CaseGrid.astro';
+import Footer from '../../components/Footer.astro';
+import t from '../../i18n/zh.json';
+---
+
+<Layout title={`${t.digitalHall.cases.title} - ${t.nav.logo}`} lang="zh">
+  <Navbar t={t} currentPath="/digital-hall/cases" />
+
+  <PageHero
+    title={t.digitalHall.cases.title}
+    subtitle={t.digitalHall.cases.subtitle}
+  />
+
+  <CaseGrid
+    title={t.digitalHall.cases.title}
+    subtitle={t.digitalHall.cases.subtitle}
+    items={t.digitalHall.cases.items}
+  />
+
+  <Footer t={t} />
+</Layout>

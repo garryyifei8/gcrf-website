@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #5956E9;
+  --color-secondary: #FF6B6B;
+  --color-accent: #FFD93D;
+  --color-success: #6BCB77;
+  --color-info: #4D96FF;
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F8F9FA;
+  --text-primary: #1A1A2E;
+  --text-secondary: #6C757D;
+  --text-muted: #ADB5BD;
+  --border-light: #E9ECEF;
+  --border-default: #DEE2E6;
+  --shadow-colored: 0 8px 24px rgba(89, 86, 233, 0.25);
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --gradient-warm: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+@layer base {
+  body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  html { scroll-behavior: smooth; }
+  h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+  }
+  h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+  }
+  h3 {
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--text-primary);
+  }
+  h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text-primary);
+  }
+  p {
+    line-height: 1.7;
+    color: var(--text-secondary);
+  }
+  a { text-decoration: none; }
+}
+
+@layer utilities {
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .bg-gradient-primary { background: var(--gradient-primary); }
+  .bg-gradient-secondary { background: var(--gradient-secondary); }
+  .bg-gradient-success { background: var(--gradient-success); }
+  .bg-gradient-warm { background: var(--gradient-warm); }
+  .shadow-colored { box-shadow: var(--shadow-colored); }
+  .container-custom {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .container-custom { padding-left: 3rem; padding-right: 3rem; }
+  }
+  @media (min-width: 1024px) {
+    .container-custom { padding-left: 4rem; padding-right: 4rem; }
+  }
+  .section-py { padding-top: 8rem; padding-bottom: 8rem; }
+  @media (max-width: 768px) {
+    .section-py { padding-top: 6rem; padding-bottom: 6rem; }
+  }
+  .shape-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.3;
+    pointer-events: none;
+  }
+  .shape-blob-purple { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+  .shape-blob-pink { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+  .shape-blob-blue { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+  .reveal { opacity: 0; }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+  .animate-float { animation: float 3s ease-in-out infinite; }
+
+  /* Card hover lift effect */
+  .case-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .case-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(89, 86, 233, 0.15);
+  }
+
+  /* Image lazy load animation */
+  .img-lazy {
+    opacity: 0;
+    filter: blur(10px);
+    transition: opacity 0.6s ease, filter 0.6s ease;
+  }
+  .img-lazy.loaded {
+    opacity: 1;
+    filter: blur(0);
+  }
+
+  /* Gradient background animation for hero */
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+  }
+
+  /* Stats counter styles */
+  .stat-counter {
+    display: inline-block;
+  }
+}

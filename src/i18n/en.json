@@ -1,0 +1,373 @@
+{
+  "nav": {
+    "logo": "GCRF",
+    "items": [
+      { "label": "Home", "href": "/en" },
+      { "label": "Exhibition Hall", "href": "/en/digital-hall", "children": [
+        { "label": "Full-Scene Service", "href": "/en/digital-hall/full-scene" },
+        { "label": "Digital Asset Management", "href": "/en/digital-hall/asset-management" },
+        { "label": "Visual Production", "href": "/en/digital-hall/visual-production" },
+        { "label": "Exhibition Cases", "href": "/en/digital-hall/cases" }
+      ]},
+      { "label": "Education", "href": "/en/education", "children": [
+        { "label": "AR/VR Books", "href": "/en/education/arvr-books" },
+        { "label": "K12 Platform", "href": "/en/education/k12-platform" },
+        { "label": "VR Classroom", "href": "/en/education/vr-classroom" },
+        { "label": "Education Cases", "href": "/en/education/cases" }
+      ]},
+      { "label": "Platform", "href": "/en/platform", "children": [
+        { "label": "Smart Museum IoT", "href": "/en/platform/iot" },
+        { "label": "Media Platform", "href": "/en/platform/media" },
+        { "label": "Museum Platform", "href": "/en/platform/museum" },
+        { "label": "Platform Cases", "href": "/en/platform/cases" }
+      ]},
+      { "label": "AI", "href": "/en/ai", "children": [
+        { "label": "Digital Human", "href": "/en/ai/digital-human" },
+        { "label": "AI Content Platform", "href": "/en/ai/content" },
+        { "label": "AI Smart Terminal", "href": "/en/ai/terminal" },
+        { "label": "AI Cases", "href": "/en/ai/cases" }
+      ]},
+      { "label": "About", "href": "/en/about", "children": [
+        { "label": "Company Profile", "href": "/en/about/profile" },
+        { "label": "History", "href": "/en/about/history" },
+        { "label": "Partners", "href": "/en/about/partners" },
+        { "label": "Contact Us", "href": "/en/about/contact" }
+      ]}
+    ],
+    "lang": "中文",
+    "langHref": "/"
+  },
+  "home": {
+    "hero": {
+      "title": "Digital Visual Full-Scenario Expert",
+      "subtitle": "Shenzhen GCRF Technology Co., Ltd.",
+      "description": "Technology empowerment, creating new visual experiences. Focused on digital visual technology, providing full-scenario immersive solutions.",
+      "cta1": "Contact Us",
+      "cta1Href": "/en/about#contact",
+      "cta2": "Learn More",
+      "cta2Href": "/en/about"
+    },
+    "businessOverview": {
+      "title": "Core Business",
+      "subtitle": "CORE BUSINESS",
+      "items": [
+        {
+          "name": "Digital Exhibition Hall",
+          "nameEn": "Digital Exhibition Hall",
+          "description": "Fourth-generation smart exhibition hall concept, leading China's Exhibition Hall 5.0 cloud era.",
+          "href": "/en/digital-hall",
+          "icon": "building"
+        },
+        {
+          "name": "Digital Education",
+          "nameEn": "Digital Education",
+          "description": "World's first AR/VR picture books, K12 teaching platform, 2000+ VR classroom cases.",
+          "href": "/en/education",
+          "icon": "book"
+        },
+        {
+          "name": "Digital Platform",
+          "nameEn": "Digital Platform",
+          "description": "Smart museum IoT, digital media culture, and digital museum — three major platforms.",
+          "href": "/en/platform",
+          "icon": "platform"
+        },
+        {
+          "name": "AI Applications",
+          "nameEn": "AI Applications",
+          "description": "Digital humans, AIGC content platform, AI smart terminals — empowering the future.",
+          "href": "/en/ai",
+          "icon": "ai"
+        }
+      ]
+    },
+    "featuredCases": {
+      "title": "Featured Cases",
+      "subtitle": "FEATURED CASES",
+      "items": [
+        { "name": "Sichuan Two Bombs City Museum", "tag": "Exhibition Hall", "description": "Key cultural project, 11,000㎡ exhibition area, won Top Ten Boutique Award", "image": "/images/cases/two-bombs-museum.jpg" },
+        { "name": "Great Wave from Pearl River Hall", "tag": "Exhibition Hall", "description": "1,305m route, 3,234 exhibits showcasing Guangdong's 40 years of reform", "image": "/images/cases/great-wave-pearl-river.jpg" },
+        { "name": "VR Science Classroom", "tag": "Education", "description": "Modern VR teaching spaces for physics, chemistry, and biology experiments", "image": "/images/cases/vr-science-classroom.jpg" },
+        { "name": "Nanjing Eco-Tech Island", "tag": "Platform", "description": "Full-domain digital twin IoT for comprehensive park digitalization", "image": "/images/cases/nanjing-eco-island.jpg" }
+      ],
+      "viewAll": "View More Cases"
+    }
+  },
+  "digitalHall": {
+    "hero": {
+      "title": "Digital Exhibition Hall",
+      "subtitle": "DIGITAL EXHIBITION HALL",
+      "description": "Leading China's Exhibition Hall 5.0 cloud era, pioneering smart 'cloud' exhibitions"
+    },
+    "fullScene": {
+      "title": "Full-Scenario Service",
+      "subtitle": "FULL-SCENARIO SERVICE",
+      "description": "Pioneered the fourth-generation exhibition hall concept integrating smart, energy-efficient, and multifunctional venues. Creating exhibitions with a sense of technology, interactivity, and futurism.",
+      "serviceChain": [
+        { "name": "Planning & Design", "description": "Exhibition theme planning and spatial creative design" },
+        { "name": "Digital Content", "description": "3D animation, film effects, interactive content production" },
+        { "name": "Multimedia Integration", "description": "AV equipment selection, system integration and debugging" },
+        { "name": "Spatial Presentation", "description": "Exhibition construction, decoration and scene building" },
+        { "name": "Software Systems", "description": "Exhibition management systems, interactive software development" }
+      ],
+      "scenes": [
+        { "name": "Corporate Hall", "description": "Exhibition halls for corporate brand and history promotion" },
+        { "name": "Memorial Hall", "description": "Commemorating history or notable figures with technology" },
+        { "name": "Museum", "description": "Showcasing richer museum research findings with digital technology" },
+        { "name": "Planning Hall", "description": "Fifth-generation planning halls bridging government and public communication" },
+        { "name": "Science Center", "description": "Inspiring scientific interest through immersive, interactive experiences" },
+        { "name": "Art Gallery", "description": "Visual art centered spaces with promotion and cultural education functions" }
+      ]
+    },
+    "assetMgmt": {
+      "title": "Digital Asset Management",
+      "subtitle": "DIGITAL ASSET MANAGEMENT",
+      "description": "Standardized and scientific management of museum digital resources, transforming them into museum-characteristic digital assets.",
+      "features": [
+        { "name": "RFID Auto Statistics", "description": "Automated data collection for inventory verification, storage, and transfer" },
+        { "name": "Advanced Technology", "description": "3D scanning and internet technology to build digital archives for each artifact" },
+        { "name": "Smart Storage Cabinet", "description": "Integrated manual, electric, and computer-controlled storage with real-time monitoring" },
+        { "name": "Professional Team", "description": "One-stop solution from digitization, 3D scanning to cultural promotion" },
+        { "name": "Independent R&D", "description": "Proprietary wireless sensors, position reminders, and RF tags" },
+        { "name": "Strong Scalability", "description": "Seamless integration with government management platforms" }
+      ]
+    },
+    "visualProd": {
+      "title": "Digital Vision Production",
+      "subtitle": "DIGITAL VISION",
+      "items": [
+        { "name": "Interactive Technology", "description": "Human-computer interaction through motion, sound, and temperature sensing, creating visually stunning digital interactive scenes." },
+        { "name": "Virtual Simulation", "description": "VR, AR, MR technology creating and experiencing virtual worlds for immersive experiences." },
+        { "name": "Scene Construction", "description": "Holographic technology for immersive audio-visual experiences, customizable for special needs." },
+        { "name": "Film & Animation", "description": "3D animation, commercial films, promotional videos with high-level digital visual technology." }
+      ]
+    },
+    "cases": {
+      "title": "Exhibition Cases",
+      "subtitle": "EXHIBITION CASES",
+      "items": [
+        { "name": "Sichuan Two Bombs City Museum", "tag": "Museum", "description": "Key cultural project, 11,000㎡ exhibition area, opened in 2024, won Top Ten Boutique Award", "image": "/images/cases/two-bombs-museum.jpg" },
+        { "name": "Deng Jiaxian Centennial Exhibition", "tag": "Memorial", "description": "Commemorating Academician Deng Jiaxian's achievements through four life scenes", "image": "/images/cases/deng-jiaxian.jpg" },
+        { "name": "Great Wave from Pearl River Hall", "tag": "Planning Hall", "description": "1,305m route, 6,300㎡ area, 3,234 exhibits showcasing 40 years of reform", "image": "/images/cases/great-wave-pearl-river.jpg" },
+        { "name": "Xinjiang Kashgar Aid Exhibition", "tag": "Memorial", "description": "2,000㎡ area integrating intelligent robot narration and multimedia", "image": "/images/cases/kashgar-exhibition.jpg" },
+        { "name": "Shenzhen Dapeng Geological Museum", "tag": "Museum", "description": "Only national geological scenic area in Pearl River Delta with naked-eye 3D", "image": "/images/cases/dapeng-geological.jpg" },
+        { "name": "Guhan TCM Digital Exhibition", "tag": "Science Center", "description": "Key tourism project with 2 original and 4 nationally pioneering metaverse technologies", "image": "/images/cases/guhan-tcm.jpg" },
+        { "name": "Mianyang Third-Front Museum", "tag": "Museum", "description": "Spiritual monument of Sichuan-Chongqing region, Two Bombs and One Star spirit base", "image": "/images/cases/mianyang-museum.jpg" },
+        { "name": "Zhuhai Port Bay No.1 Hall", "tag": "Planning Hall", "description": "Showcasing high-tech zone urban development journey", "image": "/images/cases/zhuhai-port-bay.jpg" },
+        { "name": "Meihekou E-commerce Park", "tag": "Corporate Hall", "description": "Modern sci-tech complex integrating R&D innovation and industrial incubation", "image": "/images/cases/meihekou-ecommerce.jpg" },
+        { "name": "Cultural Youth Experience Center", "tag": "Science Center", "description": "Seven exhibition halls including Chinese language, classics, and technology" },
+        { "name": "Zhuhai-Macau Rule of Law Base", "tag": "Memorial", "description": "Metaverse interactive technology for full-sensory immersive experience", "image": "/images/cases/zhuhai-law-base.jpg" },
+        { "name": "Nanping City Planning Museum", "tag": "Planning Hall", "description": "Wuyi New Area 'Sky Round, Earth Square' urban planning exhibition", "image": "/images/cases/nanping-planning.jpg" }
+      ]
+    }
+  },
+  "education": {
+    "hero": {
+      "title": "Digital Education",
+      "subtitle": "DIGITAL EDUCATION",
+      "description": "Technology empowering education, creating immersive learning experiences"
+    },
+    "arvrBooks": {
+      "title": "AR/VR Picture Book Series",
+      "subtitle": "Immersive Experience, Fun Learning",
+      "description": "World's first AR/VR picture books with VR glasses and APP for immersive interactive reading. Stimulates imagination, improves focus and learning interest. Includes Space Exploration science series and Emergency Survival safety knowledge series, with cumulative sales exceeding 100,000 copies.",
+      "features": ["World's First AR/VR Books", "VR Glasses + APP", "Immersive Interactive Reading", "100,000+ Copies Sold"]
+    },
+    "k12Platform": {
+      "title": "K12 AR/VR Teaching Platform",
+      "subtitle": "Centralized Resources, Smart Distribution",
+      "description": "Centralized storage, intelligent distribution and dynamic updates of quality AR/VR courses. Teachers can call on demand and flexibly combine teaching content, promoting balanced and efficient resource flow.",
+      "features": ["Centralized Course Storage", "Smart Distribution", "On-Demand Access", "Personalized Learning"]
+    },
+    "vrClassroom": {
+      "title": "K-12 VR Classroom",
+      "subtitle": "45-55 Student VR Classroom Solution",
+      "description": "K-12 VR classrooms equipped with immersive devices and interactive courses. Includes VR headsets, interactive smart tablet for teachers, VR teaching resources, and sync playback system supporting up to 200 devices simultaneously.",
+      "features": ["Immersive VR Devices", "Smart Teacher Tablet", "Sync Playback System", "Supports 200 Devices"]
+    },
+    "stats": {
+      "title": "Key Metrics",
+      "items": [
+        { "value": "2000+", "label": "Projects Delivered" },
+        { "value": "600+", "label": "VR Classrooms" },
+        { "value": "100+", "label": "VR Party Education" },
+        { "value": "350+", "label": "VR Libraries" },
+        { "value": "450+", "label": "VR Psychology" }
+      ]
+    },
+    "cases": {
+      "title": "Education Cases",
+      "subtitle": "EDUCATION CASES",
+      "items": [
+        { "name": "AR/VR Picture Book Series", "tag": "AR/VR Books", "description": "World's first AR/VR picture books, science and safety knowledge series, 100,000+ copies sold", "image": "/images/cases/arvr-books-case.jpg" },
+        { "name": "VR Science Classroom", "tag": "VR Classroom", "description": "Immersive science education space covering life science, material science, earth and universe", "image": "/images/cases/vr-science-classroom.jpg" },
+        { "name": "Shandong Huicheng VR Lab", "tag": "VR Classroom", "description": "Aligned with K-12 curriculum standards, covering foundational and exploratory experiments", "image": "/images/cases/huicheng-school.jpg" },
+        { "name": "Zhengzhou Military VR History Room", "tag": "VR Party Ed", "description": "Modern red education space combining immersive experience, interactive learning, and national defense", "image": "/images/cases/military-vr-party.jpg" }
+      ]
+    }
+  },
+  "platform": {
+    "hero": {
+      "title": "Digital Platform",
+      "subtitle": "DIGITAL PLATFORM",
+      "description": "Smart management, digital communication, empowering cultural and tourism digital transformation"
+    },
+    "iotPlatform": {
+      "title": "Smart Museum IoT Platform",
+      "subtitle": "Technology Empowerment — Bringing Artifacts to Life",
+      "description": "Integrating environmental monitoring, smart security, and artifact traceability through IoT technology for comprehensive intelligent museum management.",
+      "features": [
+        { "name": "Smart Environmental Monitoring", "description": "Real-time temperature, humidity, light, air quality monitoring with automatic device adjustment" },
+        { "name": "Full-Domain Security", "description": "Integrated video surveillance, intrusion alarm, electronic patrol with millisecond response" },
+        { "name": "Smart Artifact Management", "description": "Unique digital ID for each artifact, full-process digital management" },
+        { "name": "Mature Technology", "description": "IoT, big data, AI technologies providing solid foundation" }
+      ]
+    },
+    "mediaPlatform": {
+      "title": "Digital Convergence Media Platform",
+      "subtitle": "Connecting Culture — Intelligent Future",
+      "description": "Aggregating multimedia content with intelligent algorithms for one-click production and precise distribution.",
+      "features": [
+        { "name": "Intelligent Content Production", "description": "AI-powered content creation, rapid editing and multi-format generation" },
+        { "name": "Full-Domain Distribution", "description": "Integrated platform resources, produce once distribute everywhere" },
+        { "name": "Precision Data Analytics", "description": "Deep user data mining for accurate profiling and personalized recommendations" },
+        { "name": "Government Services Integration", "description": "One-stop platform for policy release, public opinion collection, and online services" }
+      ]
+    },
+    "museumPlatform": {
+      "title": "Digital Museum Platform",
+      "subtitle": "The 'Digital Hub' of Museums",
+      "description": "Establishing a digital hub for museums — managing and utilizing digital assets effectively, empowering museums in both physical and digital spaces for deep cultural content management, innovative communication, and sustainable value creation.",
+      "capabilities": [
+        { "name": "Asset Standardization", "description": "Unified digital asset archive with standardized, structured, and searchable management" },
+        { "name": "Agile Curation & Publishing", "description": "Low-threshold visual tools for rapid online exhibition assembly and publishing" },
+        { "name": "Intelligent Experience Fusion", "description": "Connecting online and offline visitor flows with AIGC for rich narrative content" },
+        { "name": "Content Production Efficiency", "description": "Deep AIGC integration into workflows, significantly reducing production costs and cycles" }
+      ],
+      "specs": [
+        { "label": "High Performance", "value": "Large 3D models load in <5s, supports 10,000+ concurrent users" },
+        { "label": "Strong Security", "value": "Copyright watermarks, tiered permissions, audit logs, offsite backup" },
+        { "label": "Wide Compatibility", "value": "Supports Web/iOS/Android, glTF/FBX/OBJ 3D formats" },
+        { "label": "Open API", "value": "API interfaces for collection management and ticketing system integration" }
+      ]
+    },
+    "cases": {
+      "title": "Platform Cases",
+      "subtitle": "PLATFORM CASES",
+      "items": [
+        { "name": "Gemdale Group", "tag": "Enterprise", "description": "Total assets ~334.8 billion RMB, Forbes Global 2000 and Fortune China 500", "image": "/images/cases/jindi-group.jpg" },
+        { "name": "Left Bank Sci-Tech Park", "tag": "Smart Exhibition", "description": "Composite park blending technology exhibition and ecological experience", "image": "/images/cases/zuoan-park.jpg" },
+        { "name": "Nanjing Eco-Tech Island", "tag": "Smart Park", "description": "Full-domain digital twin IoT for 'Eco-Tech City, Low-Carbon Smart Island'", "image": "/images/cases/nanjing-eco-island.jpg" },
+        { "name": "Zhonganxiao Smart Park", "tag": "Smart Park", "description": "Smart park management platform with visitor authorization and vehicle booking", "image": "/images/cases/zhonganxiao-park.jpg" },
+        { "name": "Urumqi Midong Civilization Center", "tag": "Media Platform", "description": "Distributed system service platform with big data decision-making system" },
+        { "name": "Suining Konka Exhibition", "tag": "Smart Exhibition", "description": "Exhibition planning, spatial design, and intelligent control" }
+      ]
+    }
+  },
+  "ai": {
+    "hero": {
+      "title": "AI Applications",
+      "subtitle": "AI APPLICATIONS",
+      "description": "Empowering the digital visual industry with AI technology, pioneering a new era of intelligent interaction"
+    },
+    "digitalHuman": {
+      "title": "Digital Human",
+      "subtitle": "AI Digital Human",
+      "description": "AI virtual avatars powered by large language models and digital twin technology, capable of natural language understanding, multilingual real-time interaction, and emotional expression. Available in 2D/3D forms for exhibition navigation, online customer service, brand endorsement, and more.",
+      "features": [
+        { "name": "LLM-Powered", "description": "Natural language understanding and generation based on large language models, supporting multi-turn dialogue and knowledge Q&A" },
+        { "name": "Multilingual Interaction", "description": "Real-time dialogue in Chinese, English, Japanese, Korean with natural speech synthesis" },
+        { "name": "Emotional Expression", "description": "Facial expressions and body language matching context for humanized interaction" },
+        { "name": "Multi-Scene Deployment", "description": "Flexible deployment for exhibition navigation, customer service, brand endorsement, live streaming" }
+      ]
+    },
+    "aiContent": {
+      "title": "AI Content Platform",
+      "subtitle": "AIGC Content Platform",
+      "description": "One-stop content production platform built on the latest generative AI technology, supporting intelligent generation of text, images, video, and 3D models across multiple modalities.",
+      "features": [
+        { "name": "Smart Copywriting", "description": "One-click generation of exhibition commentary, promotional copy, press releases with customizable style and tone" },
+        { "name": "AI Visual Creation", "description": "Auto-generate posters, exhibition boards, promotional graphics from text descriptions with brand consistency" },
+        { "name": "AI Video Production", "description": "Auto-generate promotional films, tour videos, short videos with digital human presenters and smart editing" },
+        { "name": "AI-Assisted Curation", "description": "Intelligent recommendations for exhibition layout, visitor flow design, and content arrangement based on exhibit data" }
+      ]
+    },
+    "aiTerminal": {
+      "title": "AI Smart Terminal",
+      "subtitle": "AI Smart Terminal",
+      "description": "Next-generation intelligent hardware product line integrating AI capabilities, bringing large model capabilities to specific scenarios for exhibition halls, campuses, and parks.",
+      "products": [
+        { "name": "AI Guide Screen", "description": "Large-screen interactive terminal with AI Q&A, smart navigation, and multilingual narration. Touch and voice dual-mode interaction with personalized tour route recommendations." },
+        { "name": "Smart Q&A Kiosk", "description": "Built on RAG (Retrieval-Augmented Generation) technology with professional knowledge base for precise artifact information and exhibition content Q&A. Supports voice and text dual-channel interaction." },
+        { "name": "AR Glasses AI Assistant", "description": "Next-gen AR smart glasses with real-time overlay of exhibit information, historical scene reconstruction, and multilingual translation. AI understands user focus to proactively push relevant knowledge." }
+      ]
+    },
+    "cases": {
+      "title": "AI Cases",
+      "subtitle": "AI CASES",
+      "items": [
+        { "name": "National Museum AI Digital Human", "tag": "AI", "description": "Multilingual digital human guide serving 5,000+ visitors daily" },
+        { "name": "Exhibition Hall AIGC Content", "tag": "AI", "description": "Auto-generated 500+ exhibit commentaries, greatly improving content production efficiency" },
+        { "name": "Campus AI Terminal Deployment", "tag": "AI", "description": "Deployed 200+ AI learning terminals serving 30,000+ students" },
+        { "name": "Enterprise AI Service System", "tag": "AI", "description": "Intelligent visitor reception with 100,000+ annual service interactions" }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About Us",
+      "subtitle": "ABOUT US",
+      "description": "Digital visual full-scenario expert, technology empowerment for new visual experiences"
+    },
+    "intro": {
+      "title": "Company Profile",
+      "subtitle": "COMPANY PROFILE",
+      "description": "Shenzhen GCRF Technology Co., Ltd. was established in Shenzhen in 2017, focusing on digital visual technology and providing full-scenario immersive solutions for government and enterprises. With digital visual technology at its core, the company focuses on immersive experience implementation, deeply cultivating cultural tourism, education, and government-enterprise visual content creation with full-chain services (from creative planning, technology R&D, scenario implementation to operation and iteration). After nearly a decade of development, the company has accumulated multiple intellectual property rights and gained deep recognition from customers across industries.",
+      "stats": [
+        { "value": "2017", "label": "Founded" },
+        { "value": "10+", "label": "Years Experience" },
+        { "value": "2000+", "label": "Projects" },
+        { "value": "100+", "label": "Partners" }
+      ]
+    },
+    "timeline": {
+      "title": "Development History",
+      "subtitle": "DEVELOPMENT HISTORY",
+      "items": [
+        { "year": "2017-2018", "event": "Published world's first AR/VR picture books; K12 AR/VR teaching platform launched; multiple school VR classrooms delivered" },
+        { "year": "2019-2021", "event": "Digital exhibition hall system established; first batch successfully delivered" },
+        { "year": "2021-2022", "event": "Smart museum platform launched; digital media platform completed trial operation" },
+        { "year": "2024", "event": "5D cinema and holographic display launched; first full-stack service museum opened to wide acclaim" },
+        { "year": "2025", "event": "Sichuan Two Bombs City Museum won Top Ten Boutique Award; digital museum content platform began beta testing" }
+      ]
+    },
+    "partners": {
+      "title": "Partners",
+      "subtitle": "COOPERATIVE PARTNER"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "subtitle": "CONTACT US",
+      "addresses": [
+        { "name": "Headquarters", "address": "6F, Building B, Shenfubao Sci-Tech Industrial Park, Bonded Zone, Futian, Shenzhen" },
+        { "name": "Southwest Division", "address": "6F, Building 1, Gulf Stream Jingong, Fudi Financial Island, No.1288 Huandao Road, Jinjiang, Chengdu" }
+      ],
+      "phone": { "label": "Phone", "value": "18030477779" },
+      "website": { "label": "Website", "value": "www.szsdhjt.com" },
+      "form": {
+        "name": "Name",
+        "namePlaceholder": "Enter your name",
+        "email": "Email",
+        "emailPlaceholder": "Enter your email",
+        "message": "Message",
+        "messagePlaceholder": "Enter your message",
+        "submit": "Send Message",
+        "notice": "We will contact you as soon as possible"
+      }
+    }
+  },
+  "footer": {
+    "companyName": "GCRF Technology",
+    "copyright": "© 2025 Shenzhen GCRF Technology Co., Ltd. All Rights Reserved"
+  }
+}
